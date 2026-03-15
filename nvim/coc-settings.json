@@ -1,0 +1,11 @@
+{
+  "clangd.path": "C:\\Program Files\\LLVM\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--query-driver=C:/Strawberry/c/bin/*",
+    "--background-index",
+    "--pch-storage=memory"
+  ],
+  "diagnostic.messageTarget": "float",
+  "diagnostic.checkCurrentLine": true,
+  "suggest.noselect": false
+}
